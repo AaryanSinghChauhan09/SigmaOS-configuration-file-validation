@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-configuration-file-validation — config syntax validator.
 //!
 //! Detects format by extension/content and runs format-appropriate
