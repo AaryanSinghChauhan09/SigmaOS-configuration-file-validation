@@ -1,6 +1,6 @@
 ---
 name: sigmaos-configuration-file-validation-maintenance
-description: Maintain SigmaOS-configuration-file-validation (system): Configuration File Validation
+description: "Maintain SigmaOS-configuration-file-validation (system): Configuration File Validation"
 ---
 
 # SigmaOS-configuration-file-validation Maintenance & Parity Skill
