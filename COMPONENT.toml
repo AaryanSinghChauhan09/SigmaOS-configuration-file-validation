@@ -7,7 +7,7 @@ description = "Configuration File Validation"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-configuration-file-validation"]
 depends_on = []
 
 [maturity]
