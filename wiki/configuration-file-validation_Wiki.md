@@ -4,7 +4,7 @@ Configuration File Validation
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-configuration-file-validation`
 - **Maturity:** Implemented
 - **Language:** rust
 
