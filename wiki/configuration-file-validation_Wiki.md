@@ -1,6 +1,6 @@
 # SigmaOS-configuration-file-validation Component Wiki
 
-Configuration File Validation
+Config syntax validator.
 
 ## Component contract
 

@@ -3,7 +3,7 @@ name = "SigmaOS-configuration-file-validation"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Configuration File Validation"
+description = "Config syntax validator."
 upstream = []
 
 [contract]

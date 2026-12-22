@@ -1,10 +1,10 @@
 # SigmaOS-configuration-file-validation
 
-Configuration File Validation
+Config syntax validator.
 
 ## Overview
 
-`SigmaOS-configuration-file-validation` — Configuration File Validation. It follows the fleet-wide
+`SigmaOS-configuration-file-validation` — Config syntax validator.. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

@@ -1,6 +1,6 @@
 # SigmaOS-configuration-file-validation
 
-- **Description:** Configuration File Validation
+- **Description:** Config syntax validator.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~491 non-empty LOC
 - **Tests:** `tests/` present
